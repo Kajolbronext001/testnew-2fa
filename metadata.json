@@ -1,0 +1,6 @@
+{
+  "name": "App Cloner",
+  "description": "একটি Clean, Simple এবং Modern Android App Cloner with Sandbox Isolation, Sandbox Shell, and Gallery Video Camera Feed Bypass.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
